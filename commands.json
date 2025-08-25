@@ -1,0 +1,38 @@
+{
+    "work": {
+    "action": "workflow",
+    "target": "my_work_day",
+    "url": "https://onecognizant.cognizant.com/",
+    "profile_name": "Default"
+  },
+
+  "open youtube": {
+    "action": "open_url",
+    "url": "https://www.youtube.com/",
+    "profile_name": "Guest Profile"
+  },
+  "open onecognizant": {
+    "action": "workflow",
+    "target": "open_onecognizant",
+    "url": "https://onecognizant.cognizant.com/",
+    "profile_name": "Default"
+  },
+  "timesheet": {
+    "action": "workflow",
+    "target": "timesheet_workflow",
+    "url": "https://onecognizant.cognizant.com/",
+    "profile_name": "Default"
+  },
+  "tru time": {
+    "action": "workflow",
+    "target": "tru_time_workflow",
+    "url": "https://onecognizant.cognizant.com/",
+    "profile_name": "Default"
+  },
+    "open sailpoint": {
+    "action": "workflow",
+    "target": "open_sailpoint_workflow",
+    "url": "http://localhost:8080/identityiq/login.jsf",
+    "profile_name": "Default"
+  }
+}
